@@ -1,0 +1,17 @@
+@charset "utf-8";
+/* styles.css */
+/* styles.css */
+body {
+    background-color: #000000; /* Color de fondo negro */
+}
+
+/* Opcional: Estilo para centrar y dar espacio a la página principal */
+.container {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Opcional: Estilo para destacar el contenido en las páginas */
+.card-body {
+    min-height: 400px;
+}
